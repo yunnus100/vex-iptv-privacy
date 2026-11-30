@@ -1,0 +1,20 @@
+#EXTM3U
+# VEX IPTV — reviewer test playlist (legal, free-to-air + Creative Commons only)
+# VEX IPTV is a player and provides no content of its own. This M3U is supplied
+# only so Google reviewers can see the app working. Every entry below is either an
+# official broadcaster's own free live stream or a Creative Commons / public film.
+
+#EXTINF:-1 tvg-name="NHK World" group-title="Live TV · News",NHK World (Japan public broadcaster)
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English" group-title="Live TV · News",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-name="Africanews English" group-title="Live TV · News",Africanews English (Euronews)
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-name="ABC News" group-title="Live TV · News",ABC News (Australia)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-name="DW English" group-title="Live TV · News",DW English (Deutsche Welle)
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-name="Big Buck Bunny" group-title="Movies (Creative Commons)",Big Buck Bunny (Blender, CC-BY)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 tvg-name="Sintel" group-title="Movies (Creative Commons)",Sintel (Blender, CC-BY)
+https://archive.org/download/Sintel/sintel-2048-surround.mp4
